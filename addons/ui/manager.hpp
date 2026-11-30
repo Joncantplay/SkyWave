@@ -13,16 +13,29 @@ class skw_ui_manager {
             PLACEHOLDER;
             colorBackground[] = COLOR_PANEL;
         };
+        // Title bar like the radio window's, in the current design (skw_ui_fnc_designApply).
+        class HeaderBackground: RscPicture {
+            idc = 2030;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\header_ca.paa";
+        };
+        class HeaderLogo: RscPicture {
+            idc = 2031;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\logo_white_ca.paa";
+            colorText[] = {1, 1, 1, 1};
+        };
         class Header: RscText {
             idc = 2000;
             PLACEHOLDER;
             text = "$STR_skw_ui_managerTitle";
-            colorBackground[] = COLOR_HEADER;
+            colorBackground[] = {0, 0, 0, 0};
+            shadow = 1;
         };
-        class AccentLine: RscText {
+        class AccentLine: RscPicture {
             idc = 2011;
             PLACEHOLDER;
-            colorBackground[] = COLOR_ACCENT;
+            text = "\z\skw\addons\ui\data\accent_ca.paa";
         };
         class NameLabel: RscText {
             idc = 2012;
@@ -58,6 +71,248 @@ class skw_ui_manager {
             PLACEHOLDER;
             text = "\z\skw\addons\ui\data\grip_ca.paa";
         };
+        // Fairy lights of designs with lights = 1 (skw_ui_fnc_lights), hanging from the line
+        // below the title bar: over the background, below texts and buttons.
+        class LightWire0: RscPicture {
+            idc = 1950;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire1: RscPicture {
+            idc = 1951;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire2: RscPicture {
+            idc = 1952;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire3: RscPicture {
+            idc = 1953;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire4: RscPicture {
+            idc = 1954;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire5: RscPicture {
+            idc = 1955;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire6: RscPicture {
+            idc = 1956;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire7: RscPicture {
+            idc = 1957;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire8: RscPicture {
+            idc = 1958;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire9: RscPicture {
+            idc = 1959;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire10: RscPicture {
+            idc = 1960;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire11: RscPicture {
+            idc = 1961;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire12: RscPicture {
+            idc = 1962;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire13: RscPicture {
+            idc = 1963;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire14: RscPicture {
+            idc = 1964;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire15: RscPicture {
+            idc = 1965;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire16: RscPicture {
+            idc = 1966;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire17: RscPicture {
+            idc = 1967;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire18: RscPicture {
+            idc = 1968;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire19: RscPicture {
+            idc = 1969;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire20: RscPicture {
+            idc = 1970;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire21: RscPicture {
+            idc = 1971;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire22: RscPicture {
+            idc = 1972;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightWire23: RscPicture {
+            idc = 1973;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_wire_ca.paa";
+        };
+        class LightBulb0: RscPicture {
+            idc = 1974;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb1: RscPicture {
+            idc = 1975;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb2: RscPicture {
+            idc = 1976;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb3: RscPicture {
+            idc = 1977;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb4: RscPicture {
+            idc = 1978;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb5: RscPicture {
+            idc = 1979;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb6: RscPicture {
+            idc = 1980;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb7: RscPicture {
+            idc = 1981;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb8: RscPicture {
+            idc = 1982;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb9: RscPicture {
+            idc = 1983;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb10: RscPicture {
+            idc = 1984;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb11: RscPicture {
+            idc = 1985;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb12: RscPicture {
+            idc = 1986;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb13: RscPicture {
+            idc = 1987;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb14: RscPicture {
+            idc = 1988;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb15: RscPicture {
+            idc = 1989;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb16: RscPicture {
+            idc = 1990;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb17: RscPicture {
+            idc = 1991;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb18: RscPicture {
+            idc = 1992;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb19: RscPicture {
+            idc = 1993;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb20: RscPicture {
+            idc = 1994;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb21: RscPicture {
+            idc = 1995;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb22: RscPicture {
+            idc = 1996;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
+        class LightBulb23: RscPicture {
+            idc = 1997;
+            PLACEHOLDER;
+            text = "\z\skw\addons\ui\data\lights_bulb_ca.paa";
+        };
     };
 
     class controls {
@@ -66,46 +321,30 @@ class skw_ui_manager {
             idc = 2017;
             PLACEHOLDER;
         };
-        class CloseX: skw_ui_button {
-            idc = 2009;
-            PLACEHOLDER;
-            text = "X";
-            colorBackground[] = COLOR_HEADER;
-            onButtonClick = "closeDialog 0";
-        };
-        class TabPersonal: skw_ui_button {
-            idc = 2001;
-            PLACEHOLDER;
-            text = "$STR_skw_ui_tabPersonal";
-            onButtonClick = "'personal' call skw_ui_fnc_managerShow";
-        };
-        class TabServer: skw_ui_button {
-            idc = 2002;
-            PLACEHOLDER;
-            text = "$STR_skw_ui_tabServer";
-            onButtonClick = "'global' call skw_ui_fnc_managerShow";
-        };
-        class TabBuiltin: skw_ui_button {
-            idc = 2004;
-            PLACEHOLDER;
-            text = "$STR_skw_ui_tabBuiltin";
-            onButtonClick = "'builtin' call skw_ui_fnc_managerShow";
-        };
+        // See-through like the radio window's, so the title bar's picture shows.
+        ICON_BUTTON(CloseX,2009,2049,2059,"closeDialog 0","");
+        ICON_BUTTON(TabPersonal,2001,2041,2051,"'personal' call skw_ui_fnc_managerShow","");
+        ICON_BUTTON(TabServer,2002,2042,2052,"'global' call skw_ui_fnc_managerShow","");
+        ICON_BUTTON(TabBuiltin,2004,2044,2054,"'builtin' call skw_ui_fnc_managerShow","");
         class Note: RscText {
             idc = 2003;
             PLACEHOLDER;
             colorText[] = COLOR_MUTED;
         };
-        class List: RscListNBox {
+        // Several stations can be selected: Ctrl + click adds one, Shift + click a range.
+        // Name on the left, genre on the right.
+        class List: RscListBox {
             idc = 2100;
             PLACEHOLDER;
-            columns[] = {0, 0.6};
-            drawSideArrows = 0;
-            idcLeft = -1;
-            idcRight = -1;
+            style = 32;
             colorBackground[] = COLOR_FIELD;
-            colorSelectBackground[] = COLOR_ACCENT;
-            colorSelectBackground2[] = COLOR_ACCENT;
+            // White text also on selected rows (the highlight is a light band).
+            colorSelect[] = {1, 1, 1, 1};
+            colorSelect2[] = {1, 1, 1, 1};
+            colorSelectRight[] = {1, 1, 1, 1};
+            colorSelect2Right[] = {1, 1, 1, 1};
+            colorSelectBackground[] = COLOR_SELECT;
+            colorSelectBackground2[] = COLOR_SELECT;
             onLBSelChanged = "_this call skw_ui_fnc_managerSelect";
         };
         // Input fields show their whole text as tooltip (skw_ui_fnc_fieldTooltip).
@@ -136,30 +375,10 @@ class skw_ui_manager {
             PLACEHOLDER;
             tooltip = "$STR_skw_ui_copyrightFreeTooltip";
         };
-        class New: skw_ui_button {
-            idc = 2301;
-            PLACEHOLDER;
-            text = "$STR_skw_ui_new";
-            onButtonClick = "call skw_ui_fnc_managerNew";
-        };
-        class Save: skw_ui_button {
-            idc = 2302;
-            PLACEHOLDER;
-            text = "$STR_skw_ui_save";
-            onButtonClick = "call skw_ui_fnc_managerSave";
-        };
-        class Delete: skw_ui_button {
-            idc = 2303;
-            PLACEHOLDER;
-            text = "$STR_skw_ui_delete";
-            onButtonClick = "call skw_ui_fnc_managerDelete";
-        };
-        class Toggle: skw_ui_button {
-            idc = 2306;
-            PLACEHOLDER;
-            text = "$STR_skw_ui_disable";
-            onButtonClick = "call skw_ui_fnc_managerToggle";
-        };
+        ICON_BUTTON(New,2301,2341,2351,"call skw_ui_fnc_managerNew","");
+        ICON_BUTTON(Save,2302,2342,2352,"call skw_ui_fnc_managerSave","");
+        ICON_BUTTON(Delete,2303,2343,2353,"call skw_ui_fnc_managerDelete","");
+        ICON_BUTTON(Toggle,2306,2346,2356,"call skw_ui_fnc_managerToggle","");
         class Message: RscText {
             idc = 2304;
             PLACEHOLDER;
@@ -167,12 +386,7 @@ class skw_ui_manager {
             lineSpacing = 1;
             colorText[] = COLOR_ACCENT;
         };
-        class Close: skw_ui_button {
-            idc = 2305;
-            PLACEHOLDER;
-            text = "$STR_skw_ui_close";
-            onButtonClick = "closeDialog 0";
-        };
+        ICON_BUTTON(Close,2305,2345,2355,"closeDialog 0","");
         // Invisible handles on the right and bottom edge and over the grip: drag to resize.
         class EdgeRight: skw_ui_clickable {
             idc = 2018;
@@ -186,6 +400,12 @@ class skw_ui_manager {
             idc = 2020;
             PLACEHOLDER;
             tooltip = "$STR_skw_ui_resizeHint";
+        };
+        // Over the top left corner, e.g. the Christmas hat (design decoration).
+        class Decoration: RscPicture {
+            idc = 2039;
+            PLACEHOLDER;
+            text = "";
         };
     };
 };

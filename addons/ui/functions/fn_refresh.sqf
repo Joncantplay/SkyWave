@@ -13,9 +13,14 @@ if (
     || {!alive _object}
     || {!(_object call skw_core_fnc_isRadioCapable)}
     || {!([player, _object] call skw_core_fnc_canControl)}
+    || {skw_ui_kind == "pocket" && {_object isKindOf "CAManBase"} && {!("skw_portable" in items player)}}
 ) exitWith {
     closeDialog 0;
 };
+
+_display call skw_ui_fnc_snow;
+_display call skw_ui_fnc_lights;
+(uiNamespace getVariable ["skw_ui_managerDisplay", displayNull]) call skw_ui_fnc_lights;
 
 // Volume changes from the slider are sent at most five times per second.
 if (skw_ui_pendingVolume >= 0) then {
@@ -113,16 +118,43 @@ _statusCtrl ctrlSetText (_status select 0);
 _statusCtrl ctrlSetTextColor (_status select 1);
 (_display displayCtrl 1204) ctrlSetBackgroundColor (_status select 1);
 
-// Buttons.
-(_display displayCtrl 1400) ctrlSetText localize (["STR_skw_ui_turnOn", "STR_skw_ui_turnOff"] select (_station != ""));
-(_display displayCtrl 1401) ctrlShow (_station != "" && {!_muted} && {_state == "reconnecting"});
+// Buttons. On/off is orange while the radio plays; the mute button shows the radio's state.
+// The classic design (radio window only) has white text buttons.
+private _classic = skw_ui_designLayout == "legacy" && {skw_ui_kind != "pocket"};
+[_display, 1400, "power", localize (["STR_skw_ui_turnOn", "STR_skw_ui_turnOff"] select (_station != "")),
+    ["#ffffff", skw_ui_accentHex] select (_station != "" && {!_classic})] call skw_ui_fnc_setButton;
+[_display, 1401, _station != "" && {!_muted} && {_state == "reconnecting"}] call skw_ui_fnc_showButton;
 private _radioMuted = _object getVariable ["skw_audio_muted", false];
-(_display displayCtrl 1402) ctrlSetText localize (["STR_skw_ui_muteForMe", "STR_skw_ui_unmuteForMe"] select _radioMuted);
-(_display displayCtrl 1402) ctrlEnable (_station != "");
+if (_classic) then {
+    [_display, 1402, "", localize (["STR_skw_ui_muteForMe", "STR_skw_ui_unmuteForMe"] select _radioMuted)] call skw_ui_fnc_setButton;
+} else {
+    [_display, 1402, ["volume", "mute"] select _radioMuted, "", ["#ffffff", skw_ui_accentHex] select _radioMuted] call skw_ui_fnc_setButton;
+};
+(_display displayCtrl 1402) ctrlSetTooltip localize (["STR_skw_ui_muteForMe", "STR_skw_ui_unmuteForMe"] select _radioMuted);
+[_display, 1402, true, _station != ""] call skw_ui_fnc_showButton;
 
-private _streamerButton = _display displayCtrl 1602;
-_streamerButton ctrlSetText localize (["STR_skw_ui_streamerOff", "STR_skw_ui_streamerOn"] select skw_audio_streamerMode);
-_streamerButton ctrlSetTextColor ([[0.62, 0.64, 0.68, 1], [0.96, 0.58, 0.16, 1]] select skw_audio_streamerMode);
+[_display, 1602, "", localize (["STR_skw_ui_streamerOff", "STR_skw_ui_streamerOn"] select skw_audio_streamerMode),
+    [skw_ui_mutedHex, skw_ui_accentHex] select skw_audio_streamerMode] call skw_ui_fnc_setButton;
+
+// Pocket: speaker or headphones, the active one in orange; the volume icon shows which.
+if (skw_ui_kind == "pocket") then {
+    // On the ground it only plays through its speaker; it can be picked up if there is room.
+    private _carried = _object isKindOf "CAManBase";
+    private _headphones = _carried && {(_object getVariable ["skw_portable_mode", "headphones"]) == "headphones"};
+    [_display, 1461, true, _carried] call skw_ui_fnc_showButton;
+    // L and R: headphones only on that ear, the chosen one in the accent colour; neither
+    // chosen means both ears. Only with headphones.
+    private _ear = missionNamespace getVariable ["skw_portable_ear", 0];
+    [_display, 1463, "", "L", ["#ffffff", skw_ui_accentHex] select (_ear == 1)] call skw_ui_fnc_setButton;
+    [_display, 1464, "", "R", ["#ffffff", skw_ui_accentHex] select (_ear == 2)] call skw_ui_fnc_setButton;
+    {
+        [_display, _x, true, _carried && {_headphones}] call skw_ui_fnc_showButton;
+    } forEach [1463, 1464];
+    [_display, 1462, true, _carried || {_object call skw_portable_fnc_canPickUp}] call skw_ui_fnc_showButton;
+    [_display, 1460, "speaker", localize "STR_skw_ui_speaker", [skw_ui_accentHex, "#ffffff"] select _headphones] call skw_ui_fnc_setButton;
+    [_display, 1461, "headphones", localize "STR_skw_ui_headphones", ["#ffffff", skw_ui_accentHex] select _headphones] call skw_ui_fnc_setButton;
+    (_display displayCtrl 1306) ctrlSetText format ["\z\skw\addons\ui\data\icon_%1_ca.paa", ["volume", "headphones"] select _headphones];
+};
 
 // Shared volume, or the player's own one for this radio.
 private _ownVolume = _object getVariable ["skw_audio_ownVolume", -1];
@@ -132,7 +164,16 @@ private _shownVolume = [_volume, _ownVolume] select (_ownVolume >= 0);
 if (diag_tickTime - skw_ui_volumeTouched > 1) then {
     (_display displayCtrl 1300) sliderSetPosition (_shownVolume * 100);
 };
-(_display displayCtrl 1301) ctrlSetText format [localize "STR_skw_ui_volume", round (_shownVolume * 100)];
+(_display displayCtrl 1301) ctrlSetText (if (_classic) then {
+    format [localize "STR_skw_ui_volume", round (_shownVolume * 100)]
+} else {
+    format ["%1 %2", round (_shownVolume * 100), "%"]
+});
+
+// Streamer Mode switched: grey out the stations that would stay silent, or show them again.
+if (skw_audio_streamerMode isNotEqualTo (missionNamespace getVariable ["skw_ui_streamerListed", skw_audio_streamerMode])) then {
+    call skw_ui_fnc_fillStations;
+};
 
 // Highlight the current station in the (possibly filtered) list.
 private _list = _display displayCtrl 1100;
@@ -148,6 +189,7 @@ if (lnbCurSelRow _list != _row) then {
     _list lnbSetCurSelRow _row;
     skw_ui_updating = false;
 };
+_list call skw_ui_fnc_markSelected;
 
 // Favourite star for the station playing now (only stations from the list).
 skw_ui_currentKey = ["", _listKey] select (_station != "" && {_known});
@@ -155,13 +197,13 @@ private _favourite = skw_ui_currentKey in skw_ui_favourites;
 {
     (_display displayCtrl _x) ctrlShow (skw_ui_currentKey != "");
 } forEach [1206, 1207];
-(_display displayCtrl 1206) ctrlSetTextColor ([[0.62, 0.64, 0.68, 0.6], [0.96, 0.58, 0.16, 1]] select _favourite);
+(_display displayCtrl 1206) ctrlSetTextColor ([[0.62, 0.64, 0.68, 0.6], skw_ui_colorAccent] select _favourite);
 (_display displayCtrl 1207) ctrlSetTooltip localize (["STR_skw_ui_favAdd", "STR_skw_ui_favRemove"] select _favourite);
 
 // Last tracks of this radio, newest first; refilled only when they change.
 if (skw_ui_historyMode) then {
     private _history = skw_audio_history getOrDefault [_id, []];
-    if !(_history isEqualTo skw_ui_historyShown) then {
+    if (_history isNotEqualTo skw_ui_historyShown) then {
         skw_ui_historyShown = +_history;
         private _historyList = _display displayCtrl 1105;
         skw_ui_updating = true;

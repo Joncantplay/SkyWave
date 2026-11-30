@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="SkyWave">
+    <Package name="portable">
+        <Key ID="STR_skw_portable_action">
+            <English>iWave</English>
+            <German>iWave</German>
+        </Key>
+        <Key ID="STR_skw_portable_description">
+            <English>Portable music player for internet radio, through its speaker or headphones.</English>
+            <German>Tragbarer Musikplayer für Internetradio, über Lautsprecher oder Kopfhörer.</German>
+        </Key>
+        <Key ID="STR_skw_portable_duck">
+            <English>Lower iWave during radio traffic</English>
+            <German>iWave beim Funken leiser</German>
+        </Key>
+        <Key ID="STR_skw_portable_duckAll">
+            <English>All carried iWaves</English>
+            <German>Alle getragenen iWaves</German>
+        </Key>
+        <Key ID="STR_skw_portable_duckOwn">
+            <English>Only my own</English>
+            <German>Nur mein eigenes</German>
+        </Key>
+        <Key ID="STR_skw_portable_duckAmount">
+            <English>Reduce iWave during radio traffic by</English>
+            <German>iWave beim Funken leiser um</German>
+        </Key>
+        <Key ID="STR_skw_portable_duckAmount_tooltip">
+            <English>How much quieter it plays while there is radio traffic: 50 % is half as loud, 100 % silent.</English>
+            <German>Wie viel leiser es beim Funken spielt: 50 % ist halb so laut, 100 % stumm.</German>
+        </Key>
+        <Key ID="STR_skw_portable_duckWhich">
+            <English>Which iWaves get quieter</English>
+            <German>Welche iWaves leiser werden</German>
+        </Key>
+        <Key ID="STR_skw_portable_duckWhich_tooltip">
+            <English>Only the iWave you carry, or also the ones other players carry and you hear through their speaker. iWaves on the ground never.</English>
+            <German>Nur das iWave, das du trägst, oder auch die von anderen Spielern, die du über deren Lautsprecher hörst. iWaves am Boden nie.</German>
+        </Key>
+        <Key ID="STR_skw_portable_duck_tooltip">
+            <English>With TFAR or ACRE: while you transmit or hear someone on the radio, your carried iWave plays quieter for you (or every carried iWave, see below). iWaves on the ground and vehicle radios are not affected.</English>
+            <German>Mit TFAR oder ACRE: Während du funkst oder jemanden über Funk hörst, spielt dein getragenes iWave für dich leiser (oder jedes getragene, siehe unten). iWaves am Boden und Fahrzeugradios bleiben unverändert.</German>
+        </Key>
+        <Key ID="STR_skw_portable_ear">
+            <English>iWave headphones</English>
+            <German>iWave-Kopfhörer</German>
+        </Key>
+        <Key ID="STR_skw_portable_earBoth">
+            <English>Both ears</English>
+            <German>Beide Ohren</German>
+        </Key>
+        <Key ID="STR_skw_portable_earLeft">
+            <English>Left ear only</English>
+            <German>Nur linkes Ohr</German>
+        </Key>
+        <Key ID="STR_skw_portable_earRight">
+            <English>Right ear only</English>
+            <German>Nur rechtes Ohr</German>
+        </Key>
+        <Key ID="STR_skw_portable_ear_tooltip">
+            <English>On both ears, or only on the left or the right one. Also switched with L and R in the iWave window.</English>
+            <German>Auf beiden Ohren oder nur auf dem linken oder rechten. Auch mit L und R im iWave-Fenster umschaltbar.</German>
+        </Key>
+        <Key ID="STR_skw_portable_enabled">
+            <English>Allow iWave</English>
+            <German>iWave erlauben</German>
+        </Key>
+        <Key ID="STR_skw_portable_enabled_tooltip">
+            <English>Players can play music on an iWave they carry.</English>
+            <German>Spieler können Musik auf einem iWave abspielen, den sie dabeihaben.</German>
+        </Key>
+        <Key ID="STR_skw_portable_groupHeadphones">
+            <English>Headphones</English>
+            <German>Kopfhörer</German>
+        </Key>
+        <Key ID="STR_skw_portable_groupOthers">
+            <English>Other players</English>
+            <German>Andere Spieler</German>
+        </Key>
+        <Key ID="STR_skw_portable_groupServer">
+            <English>Server</English>
+            <German>Server</German>
+        </Key>
+        <Key ID="STR_skw_portable_groupTraffic">
+            <English>Radio traffic (TFAR, ACRE)</English>
+            <German>Funkverkehr (TFAR, ACRE)</German>
+        </Key>
+        <Key ID="STR_skw_portable_keyOpen">
+            <English>Open iWave</English>
+            <German>iWave öffnen</German>
+        </Key>
+        <Key ID="STR_skw_portable_keyOpen_tooltip">
+            <English>Opens the iWave you carry. "Open radio" does the same when no radio is in reach.</English>
+            <German>Öffnet den iWave, den du dabeihast. „Radio öffnen“ tut das auch, wenn kein Radio in Reichweite ist.</German>
+        </Key>
+        <Key ID="STR_skw_portable_muteOthers">
+            <English>Mute other players' iWaves</English>
+            <German>iWaves anderer Spieler stummschalten</German>
+        </Key>
+        <Key ID="STR_skw_portable_muteOthers_tooltip">
+            <English>You no longer hear iWaves other players carry. Placed iWaves still play.</English>
+            <German>Du hörst keine iWaves mehr, die andere Spieler dabeihaben. Abgelegte iWaves spielen weiter.</German>
+        </Key>
+        <Key ID="STR_skw_portable_name">
+            <English>iWave</English>
+            <German>iWave</German>
+        </Key>
+        <Key ID="STR_skw_portable_noRoom">
+            <English>No room for the iWave, it stays on the ground.</English>
+            <German>Kein Platz für den iWave, er bleibt am Boden.</German>
+        </Key>
+        <Key ID="STR_skw_portable_notInVehicle">
+            <English>Get out to put the iWave down.</English>
+            <German>Steig aus, um den iWave abzulegen.</German>
+        </Key>
+        <Key ID="STR_skw_portable_openPlaced">
+            <English>Open iWave</English>
+            <German>iWave öffnen</German>
+        </Key>
+        <Key ID="STR_skw_portable_pickUp">
+            <English>Pick up iWave</English>
+            <German>iWave aufheben</German>
+        </Key>
+        <Key ID="STR_skw_portable_range">
+            <English>iWave speaker range</English>
+            <German>Reichweite des iWave-Lautsprechers</German>
+        </Key>
+        <Key ID="STR_skw_portable_range_tooltip">
+            <English>Distance in metres up to which others hear an iWave played through its speaker.</English>
+            <German>Entfernung in Metern, bis zu der andere einen iWave über seinen Lautsprecher hören.</German>
+        </Key>
+    </Package>
+</Project>

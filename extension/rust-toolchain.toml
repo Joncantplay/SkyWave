@@ -1,0 +1,6 @@
+# The Rust version the extension is built with. A newer compiler produces a different
+# skywave_x64.dll from the same code, which BattlEye would have to whitelist again; change it
+# only together with a new extension.
+[toolchain]
+channel = "1.99.1"
+profile = "minimal"

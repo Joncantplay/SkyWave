@@ -1,31 +1,33 @@
 /*
- * "Built-in" tab: switches the selected built-in station off for everyone on the server,
- * or on again. Host and logged-in admins only.
+ * Station manager, tab "Built-in": switches the selected built-in stations off for everyone
+ * on this server, or on again if all of them are off.
  */
 private _display = uiNamespace getVariable ["skw_ui_managerDisplay", displayNull];
 if (isNull _display || {!skw_ui_managerEditable} || {skw_ui_managerList != "builtin"}) exitWith {};
 
-if (skw_ui_managerClass == "") exitWith {
+private _list = _display displayCtrl 2100;
+private _classes = (lbSelection _list) apply {_list lbData _x};
+if (_classes isEqualTo []) exitWith {
     (_display displayCtrl 2304) ctrlSetText localize "STR_skw_ui_selectFirst";
 };
 
-private _class = skw_ui_managerClass;
 private _disabled = skw_core_disabledStations call skw_core_fnc_disabledStationList;
-private _off = _class in _disabled;
-if (_off) then {
-    _disabled = _disabled - [_class];
+private _allOff = _classes findIf {!(_x in _disabled)} < 0;
+if (_allOff) then {
+    _disabled = _disabled - _classes;
 } else {
-    _disabled pushBack _class;
+    {
+        _disabled pushBackUnique _x;
+    } forEach _classes;
 };
 ["skw_core_disabledStations", _disabled joinString ", ", "server"] call skw_core_fnc_storeSetting;
 
-private _name = (skw_core_configStations getOrDefault [_class, createHashMap]) getOrDefault ["name", _class];
+// The list keeps the selection, so they can be switched back right away.
 call skw_ui_fnc_managerFill;
-// Keep the station selected so it can be switched back right away.
-private _list = _display displayCtrl 2100;
-for "_i" from 0 to (((lnbSize _list) select 0) - 1) do {
-    if ((_list lnbData [_i, 0]) == _class) exitWith {
-        _list lnbSetCurSelRow _i;
-    };
-};
-(_display displayCtrl 2304) ctrlSetText format [localize (["STR_skw_ui_disabled", "STR_skw_ui_enabled"] select _off), _name];
+[_list] call skw_ui_fnc_managerSelect;
+private _name = (skw_core_configStations getOrDefault [_classes select 0, createHashMap]) getOrDefault ["name", _classes select 0];
+(_display displayCtrl 2304) ctrlSetText (if (count _classes == 1) then {
+    format [localize (["STR_skw_ui_disabled", "STR_skw_ui_enabled"] select _allOff), _name]
+} else {
+    format [localize (["STR_skw_ui_disabledCount", "STR_skw_ui_enabledCount"] select _allOff), count _classes]
+});

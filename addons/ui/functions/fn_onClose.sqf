@@ -4,7 +4,7 @@
  */
 call skw_ui_fnc_stopDrag;
 if (skw_ui_window isEqualTypeArray [0, 0, 0, 0]) then {
-    profileNamespace setVariable ["skw_ui_window", skw_ui_window];
+    profileNamespace setVariable [["skw_ui_window", "skw_ui_pocketWindow"] select (skw_ui_kind == "pocket"), skw_ui_window];
     saveProfileNamespace;
 };
 
@@ -20,3 +20,4 @@ if (skw_ui_pfh >= 0) then {
 };
 uiNamespace setVariable ["skw_ui_display", displayNull];
 uiNamespace setVariable ["skw_ui_target", objNull];
+skw_ui_kind = "radio";

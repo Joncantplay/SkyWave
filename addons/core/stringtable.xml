@@ -25,14 +25,6 @@
             <English>Players standing next to a vehicle (about 4 m from it) can operate its radio.</English>
             <German>Spieler, die neben einem Fahrzeug stehen (etwa 4 m davon entfernt), können dessen Radio bedienen.</German>
         </Key>
-        <Key ID="STR_skw_core_category_server">
-            <English>Server</English>
-            <German>Server</German>
-        </Key>
-        <Key ID="STR_skw_core_category_stations">
-            <English>Stations</English>
-            <German>Sender</German>
-        </Key>
         <Key ID="STR_skw_core_copyrightFreeOnly">
             <English>Copyright-free stations only</English>
             <German>Nur urheberrechtsfreie Sender</German>
@@ -42,8 +34,8 @@
             <German>Auf diesem Server lassen sich nur Sender spielen, die als frei von urheberrechtlich geschützter Musik markiert sind.</German>
         </Key>
         <Key ID="STR_skw_core_defaultStations">
-            <English>SkyWave default stations</English>
-            <German>SkyWave-Standardsender</German>
+            <English>Built-in stations</English>
+            <German>Mitgelieferte Sender</German>
         </Key>
         <Key ID="STR_skw_core_defaultStations_tooltip">
             <English>Show the stations that come with SkyWave. Turn off to offer only your own stations.</English>
@@ -72,6 +64,26 @@
         <Key ID="STR_skw_core_engineOnly_tooltip">
             <English>Vehicle radios fall silent while the engine is off and play on when it starts. Placed radios are not affected.</English>
             <German>Fahrzeugradios verstummen, solange der Motor aus ist, und spielen weiter, sobald er läuft. Aufgestellte Radios sind nicht betroffen.</German>
+        </Key>
+        <Key ID="STR_skw_core_groupBuiltIn">
+            <English>Built-in stations</English>
+            <German>Mitgelieferte Sender</German>
+        </Key>
+        <Key ID="STR_skw_core_groupEmpty">
+            <English>Empty server</English>
+            <German>Leerer Server</German>
+        </Key>
+        <Key ID="STR_skw_core_groupLists">
+            <English>Station lists</English>
+            <German>Senderlisten</German>
+        </Key>
+        <Key ID="STR_skw_core_groupOperation">
+            <English>Operation</English>
+            <German>Bedienung</German>
+        </Key>
+        <Key ID="STR_skw_core_groupStreams">
+            <English>Streams and sound</English>
+            <German>Streams und Ton</German>
         </Key>
         <Key ID="STR_skw_core_noCustomUrls">
             <English>Custom stream URLs are disabled on this server.</English>
@@ -112,6 +124,14 @@
         <Key ID="STR_skw_core_stationUnavailable">
             <English>This station is not available here.</English>
             <German>Dieser Sender ist hier nicht verfügbar.</German>
+        </Key>
+        <Key ID="STR_skw_core_tabServer">
+            <English>SkyWave Server</English>
+            <German>SkyWave Server</German>
+        </Key>
+        <Key ID="STR_skw_core_tabStations">
+            <English>SkyWave Stations</English>
+            <German>SkyWave Sender</German>
         </Key>
         <Key ID="STR_skw_core_versionMismatch">
             <English>The server runs SkyWave %1, you have %2. Radios may not work fully; update to the same version.</English>

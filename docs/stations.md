@@ -70,7 +70,7 @@ class CfgSkywaveStations {
         };
         logo = "https://rock.example.com";             // optional override: image URL, web page or .paa path
         genre = "Rock";                                // optional
-        description = "Rock classics without ads.";    // optional, tooltip
+        description = "Rock classics without ads.";    // optional, not shown at the moment
         copyrightFree = 0;                             // 1 = no copyrighted music, plays in Streamer Mode
         condition = "side group _unit == west";        // optional SQF, see below
         vehicles[] = {"Car", "Helicopter"};            // optional, only on these classes (isKindOf)

@@ -11,6 +11,10 @@
 params [["_step", 1, [0]]];
 
 private _object = call skw_ui_fnc_actionTarget;
+// No radio in reach: the iWave, if the player carries one.
+if (isNull _object && {missionNamespace getVariable ["skw_portable_enabled", false]} && {"skw_portable" in items player}) then {
+    _object = player;
+};
 if (isNull _object) exitWith {false};
 
 private _stations = [[_object, player] call skw_core_fnc_getStations] call skw_ui_fnc_listStations;

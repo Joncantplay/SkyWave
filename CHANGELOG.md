@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.2.0
+
+- New: SkyWave iWave, a portable music player. Carry it in your inventory and play internet
+  radio through its speaker (others close by hear it) or headphones (only you). Put it on the
+  ground and it plays on like a radio; anyone can operate it and pick it up.
+- iWave: headphones on one ear only (L/R), and quieter during radio traffic with TFAR or ACRE.
+- Radio window: new control bar with icons (previous and next station, on/off, random station,
+  mute for me).
+- Icons on the buttons of the radio window and the station manager.
+- Station manager: select several stations with Ctrl or Shift + click to delete or switch them
+  off together; long names no longer run into the genre column.
+- New setting "Window design": Default (the new look), Legacy (the radio window up to 1.1, with
+  an orange title bar) and Christmas, with a Santa hat, blinking fairy lights and light
+  snowfall. Other mods can add their own designs (docs/designs.md).
+- Station list: the station playing is shown in the design's colour; in Streamer Mode the
+  stations that are not copyright-free are greyed out. No more tooltips on the stations.
+- Shorter window titles and notifications without "SkyWave" in front.
+- Smoother SkyWave logo in the title bar.
+- New settings: allow the SkyWave iWave and its speaker range (server), mute other players'
+  iWaves (player).
+- The settings are now split into tabs: SkyWave, SkyWave Window, SkyWave Server, SkyWave
+  Stations and SkyWave iWave.
+
 ## 1.1.1
 
 - Fixed: the "SkyWave radio" scroll menu entry disappeared after a revive in some missions (e.g.

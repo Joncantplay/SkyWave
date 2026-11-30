@@ -41,9 +41,16 @@ if (_index < 0) then {
 };
 
 call skw_ui_fnc_managerWrite;
+// Only the saved station stays selected.
+private _list = _display displayCtrl 2100;
+skw_ui_managerUpdating = true;
+for "_i" from 0 to (lbSize _list - 1) do {
+    _list lbSetSelected [_i, false];
+};
+skw_ui_managerUpdating = false;
 call skw_ui_fnc_managerFill;
 skw_ui_managerIndex = _index;
 skw_ui_managerUpdating = true;
-(_display displayCtrl 2100) lnbSetCurSelRow _index;
+_list lbSetSelected [_index, true];
 skw_ui_managerUpdating = false;
 _message ctrlSetText format [localize "STR_skw_ui_saved", _name];

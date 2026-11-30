@@ -13,7 +13,7 @@ if (!local _logic) exitWith {};
 private _object = attachedTo _logic;
 deleteVehicle _logic;
 
-if (isNull _object) exitWith {
+if (isNull _object || {_object isKindOf "CAManBase"}) exitWith {
     "STR_skw_zeus_noObject" call skw_zeus_fnc_hint;
 };
 

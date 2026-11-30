@@ -12,7 +12,8 @@ if (!local _logic) exitWith {};
 private _object = attachedTo _logic;
 deleteVehicle _logic;
 
-if (isNull _object || {!(_object call skw_core_fnc_isRadioCapable)}) exitWith {
+// Soldiers are no radios here (an iWave is operated by the one carrying it).
+if (isNull _object || {_object isKindOf "CAManBase"} || {!(_object call skw_core_fnc_isRadioCapable)}) exitWith {
     "STR_skw_zeus_noRadio" call skw_zeus_fnc_hint;
 };
 

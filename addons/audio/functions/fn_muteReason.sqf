@@ -16,6 +16,12 @@ params [["_object", objNull, [objNull]], ["_station", "", [""]]];
 switch (true) do {
     case (_object getVariable ["skw_audio_muted", false]): {"radio"};
     case (skw_audio_muteAll): {"all"};
+    // Pockets other players carry, if this player silenced them.
+    case (
+        missionNamespace getVariable ["skw_portable_muteOthers", false]
+        && {_object isKindOf "CAManBase"}
+        && {_object != ([focusOn, player] select (isNull focusOn))}
+    ): {"pocket"};
     case (
         skw_core_engineOnly
         && {_object isKindOf "AllVehicles"}

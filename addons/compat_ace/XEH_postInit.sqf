@@ -20,6 +20,26 @@ private _action = [
     [_x, 0, ["ACE_MainActions"], _action, true] call ace_interact_menu_fnc_addActionToClass;
 } forEach ["LandVehicle", "Air", "Ship"];
 ["skw_radio", 0, ["ACE_MainActions"], _action, true] call ace_interact_menu_fnc_addActionToClass;
+["skw_portable_placed", 0, ["ACE_MainActions"], _action, true] call ace_interact_menu_fnc_addActionToClass;
+
+// iWave: open the one you carry (self-interaction), pick up a placed one.
+private _pocketAction = [
+    "skw_portable",
+    localize "STR_skw_portable_action",
+    "\z\skw\addons\portable\data\pocket_ca.paa",
+    {call skw_ui_fnc_openPocket},
+    {skw_portable_enabled && {"skw_portable" in items _player}}
+] call ace_interact_menu_fnc_createAction;
+["CAManBase", 1, ["ACE_SelfActions"], _pocketAction, true] call ace_interact_menu_fnc_addActionToClass;
+
+private _pickUpAction = [
+    "skw_portable_pickUp",
+    localize "STR_skw_portable_pickUp",
+    "\z\skw\addons\portable\data\pocket_ca.paa",
+    {_target call skw_portable_fnc_pickUp},
+    {_target call skw_portable_fnc_canPickUp}
+] call ace_interact_menu_fnc_createAction;
+["skw_portable_placed", 0, ["ACE_MainActions"], _pickUpAction, true] call ace_interact_menu_fnc_addActionToClass;
 
 // Objects Zeus turns into a radio have no class entry: add the action to the object itself.
 skw_compat_ace_objectAction = _action;

@@ -42,8 +42,8 @@
             <German>Gesamtlautstärke</German>
         </Key>
         <Key ID="STR_skw_audio_masterVolume_tooltip">
-            <English>Volume of all SkyWave radios. Only affects you.</English>
-            <German>Lautstärke aller SkyWave-Radios. Gilt nur für dich.</German>
+            <English>Volume of all radios. Only affects you.</English>
+            <German>Lautstärke aller Radios. Gilt nur für dich.</German>
         </Key>
         <Key ID="STR_skw_audio_msgConnecting">
             <English>Connecting...</English>

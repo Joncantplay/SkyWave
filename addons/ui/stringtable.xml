@@ -53,6 +53,26 @@
             <English>Delete</English>
             <German>Löschen</German>
         </Key>
+        <Key ID="STR_skw_ui_design">
+            <English>Window design</English>
+            <German>Fenster-Design</German>
+        </Key>
+        <Key ID="STR_skw_ui_designChristmas">
+            <English>Christmas</English>
+            <German>Weihnachten</German>
+        </Key>
+        <Key ID="STR_skw_ui_designLegacy">
+            <English>Legacy</English>
+            <German>Legacy</German>
+        </Key>
+        <Key ID="STR_skw_ui_designDefault">
+            <English>Default</English>
+            <German>Standard</German>
+        </Key>
+        <Key ID="STR_skw_ui_design_tooltip">
+            <English>Look of the radio window, the iWave and the station manager. Legacy: the radio window as up to version 1.1, with text buttons. Other mods can add designs.</English>
+            <German>Aussehen des Radiofensters, des iWave und des Sender-Managers. Legacy: das Radiofenster wie bis Version 1.1, mit Textknöpfen. Andere Mods können Designs hinzufügen.</German>
+        </Key>
         <Key ID="STR_skw_ui_disable">
             <English>Switch off</English>
             <German>Abschalten</German>
@@ -61,9 +81,21 @@
             <English>Switched off: %1</English>
             <German>Abgeschaltet: %1</German>
         </Key>
+        <Key ID="STR_skw_ui_disabledCount">
+            <English>Switched off %1 stations.</English>
+            <German>%1 Sender abgeschaltet.</German>
+        </Key>
         <Key ID="STR_skw_ui_disabledMark">
             <English>(switched off)</English>
             <German>(abgeschaltet)</German>
+        </Key>
+        <Key ID="STR_skw_ui_earLeftTooltip">
+            <English>Headphones only on the left ear. Click again for both ears.</English>
+            <German>Kopfhörer nur auf dem linken Ohr. Nochmal klicken für beide Ohren.</German>
+        </Key>
+        <Key ID="STR_skw_ui_earRightTooltip">
+            <English>Headphones only on the right ear. Click again for both ears.</English>
+            <German>Kopfhörer nur auf dem rechten Ohr. Nochmal klicken für beide Ohren.</German>
         </Key>
         <Key ID="STR_skw_ui_enable">
             <English>Switch on again</English>
@@ -72,6 +104,10 @@
         <Key ID="STR_skw_ui_enabled">
             <English>Switched on again: %1</English>
             <German>Wieder eingeschaltet: %1</German>
+        </Key>
+        <Key ID="STR_skw_ui_enabledCount">
+            <English>Switched on %1 stations.</English>
+            <German>%1 Sender eingeschaltet.</German>
         </Key>
         <Key ID="STR_skw_ui_favAdd">
             <English>Add to favourites (shown at the top of the list)</English>
@@ -100,6 +136,18 @@
         <Key ID="STR_skw_ui_genreOptional">
             <English>Genre (optional)</English>
             <German>Genre (optional)</German>
+        </Key>
+        <Key ID="STR_skw_ui_groupLook">
+            <English>Look</English>
+            <German>Aussehen</German>
+        </Key>
+        <Key ID="STR_skw_ui_headphones">
+            <English>Headphones</English>
+            <German>Kopfhörer</German>
+        </Key>
+        <Key ID="STR_skw_ui_headphonesTooltip">
+            <English>Only you hear it.</English>
+            <German>Nur du hörst es.</German>
         </Key>
         <Key ID="STR_skw_ui_history">
             <English>Recently played</English>
@@ -209,9 +257,25 @@
             <English>Radio off</English>
             <German>Radio aus</German>
         </Key>
+        <Key ID="STR_skw_ui_pickUp">
+            <English>Pick up</English>
+            <German>Aufheben</German>
+        </Key>
+        <Key ID="STR_skw_ui_place">
+            <English>Place on ground</English>
+            <German>Auf den Boden legen</German>
+        </Key>
         <Key ID="STR_skw_ui_playUrl">
             <English>Play URL</English>
             <German>URL abspielen</German>
+        </Key>
+        <Key ID="STR_skw_ui_pocketDisabled">
+            <English>The server does not allow the iWave.</English>
+            <German>Der Server erlaubt den iWave nicht.</German>
+        </Key>
+        <Key ID="STR_skw_ui_pocketTitle">
+            <English>iWave</English>
+            <German>iWave</German>
         </Key>
         <Key ID="STR_skw_ui_random">
             <English>Random station</English>
@@ -224,6 +288,10 @@
         <Key ID="STR_skw_ui_removed">
             <English>Deleted: %1</English>
             <German>Gelöscht: %1</German>
+        </Key>
+        <Key ID="STR_skw_ui_removedCount">
+            <English>Removed %1 stations.</English>
+            <German>%1 Sender entfernt.</German>
         </Key>
         <Key ID="STR_skw_ui_resetWindow">
             <English>Reset radio window</English>
@@ -273,9 +341,21 @@
             <English>Select a station in the list first.</English>
             <German>Wähle zuerst einen Sender in der Liste aus.</German>
         </Key>
+        <Key ID="STR_skw_ui_selectedCount">
+            <English>%1 stations selected.</English>
+            <German>%1 Sender ausgewählt.</German>
+        </Key>
         <Key ID="STR_skw_ui_sortHint">
             <English>Click to sort, click again to reverse</English>
             <German>Klicken zum Sortieren, nochmal klicken zum Umdrehen</German>
+        </Key>
+        <Key ID="STR_skw_ui_speaker">
+            <English>Speaker</English>
+            <German>Lautsprecher</German>
+        </Key>
+        <Key ID="STR_skw_ui_speakerTooltip">
+            <English>Everyone close by hears it.</English>
+            <German>Alle in der Nähe hören mit.</German>
         </Key>
         <Key ID="STR_skw_ui_station">
             <English>Station</English>
@@ -306,8 +386,8 @@
             <German>Hier nicht erlaubt: Server spielt nur urheberrechtsfreie Sender</German>
         </Key>
         <Key ID="STR_skw_ui_statusMutedStreamer">
-            <English>Muted by Streamer Mode (not copyright-free)</English>
-            <German>Stumm durch Streamer Mode (nicht urheberrechtsfrei)</German>
+            <English>Muted (Streamer Mode)</English>
+            <German>Stumm (Streamer Mode)</German>
         </Key>
         <Key ID="STR_skw_ui_statusOff">
             <English>Off</English>
@@ -340,6 +420,10 @@
         <Key ID="STR_skw_ui_tabServer">
             <English>Server stations</English>
             <German>Server-Sender</German>
+        </Key>
+        <Key ID="STR_skw_ui_tabWindow">
+            <English>SkyWave Window</English>
+            <German>SkyWave Fenster</German>
         </Key>
         <Key ID="STR_skw_ui_turnOff">
             <English>Turn off</English>

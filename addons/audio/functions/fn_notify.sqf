@@ -12,9 +12,12 @@ params [["_message", "", [""]], ["_id", "", [""]]];
 private _object = (skw_audio_playing getOrDefault [_id, [objNull, ""]]) select 0;
 if (!isNull _object) then {
     private _unit = [focusOn, player] select (isNull focusOn);
-    private _own = vehicle _unit == _object
+    // A Pocket only reports to the player carrying it.
+    private _own = if (_object isKindOf "CAManBase") then {_object == _unit} else {
+        vehicle _unit == _object
         || {_object == (uiNamespace getVariable ["skw_ui_target", objNull])}
-        || {(_unit distance _object) < 5};
+        || {(_unit distance _object) < 5}
+    };
     if (!_own || {!skw_audio_zeusMessages && {_object getVariable ["skw_core_radioEnabled", false]}}) then {
         _message = "";
     };
@@ -26,6 +29,6 @@ switch (skw_audio_statusDisplay) do {
         _message call skw_audio_fnc_hint;
     };
     case 2: {
-        systemChat format ["SkyWave: %1", _message regexReplace ["\\n", ": "]];
+        systemChat format ["Radio: %1", _message regexReplace ["\\n", ": "]];
     };
 };

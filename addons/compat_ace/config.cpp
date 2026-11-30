@@ -6,7 +6,7 @@ class CfgPatches {
         units[] = {};
         weapons[] = {};
         requiredVersion = 2.20;
-        requiredAddons[] = {"skw_ui", "skw_objects", "ace_interact_menu"};
+        requiredAddons[] = {"skw_ui", "skw_objects", "skw_portable", "ace_interact_menu"};
         // Loaded only when ACE is present.
         skipWhenMissingDependencies = 1;
     };

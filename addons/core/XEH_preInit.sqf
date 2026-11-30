@@ -28,7 +28,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_allowCustomUrls", "CHECKBOX",
     [localize "STR_skw_core_allowCustomUrls", localize "STR_skw_core_allowCustomUrls_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_server"],
+    [localize "STR_skw_core_tabServer", localize "STR_skw_core_groupStreams"],
     true,
     1
 ] call CBA_fnc_addSetting;
@@ -36,7 +36,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_offWhenEmpty", "CHECKBOX",
     [localize "STR_skw_core_offWhenEmpty", localize "STR_skw_core_offWhenEmpty_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_server"],
+    [localize "STR_skw_core_tabServer", localize "STR_skw_core_groupEmpty"],
     true,
     1
 ] call CBA_fnc_addSetting;
@@ -44,7 +44,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_allowCustomImages", "CHECKBOX",
     [localize "STR_skw_core_allowCustomImages", localize "STR_skw_core_allowCustomImages_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_server"],
+    [localize "STR_skw_core_tabServer", localize "STR_skw_core_groupStreams"],
     true,
     1
 ] call CBA_fnc_addSetting;
@@ -52,7 +52,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_allowOutside", "CHECKBOX",
     [localize "STR_skw_core_allowOutside", localize "STR_skw_core_allowOutside_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_server"],
+    [localize "STR_skw_core_tabServer", localize "STR_skw_core_groupOperation"],
     false,
     1
 ] call CBA_fnc_addSetting;
@@ -60,7 +60,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_driverCommanderOnly", "CHECKBOX",
     [localize "STR_skw_core_driverCommanderOnly", localize "STR_skw_core_driverCommanderOnly_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_server"],
+    [localize "STR_skw_core_tabServer", localize "STR_skw_core_groupOperation"],
     false,
     1
 ] call CBA_fnc_addSetting;
@@ -68,7 +68,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_engineOnly", "CHECKBOX",
     [localize "STR_skw_core_engineOnly", localize "STR_skw_core_engineOnly_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_server"],
+    [localize "STR_skw_core_tabServer", localize "STR_skw_core_groupOperation"],
     false,
     1
 ] call CBA_fnc_addSetting;
@@ -76,7 +76,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_copyrightFreeOnly", "CHECKBOX",
     [localize "STR_skw_core_copyrightFreeOnly", localize "STR_skw_core_copyrightFreeOnly_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_server"],
+    [localize "STR_skw_core_tabServer", localize "STR_skw_core_groupStreams"],
     false,
     1
 ] call CBA_fnc_addSetting;
@@ -84,7 +84,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_defaultStations", "CHECKBOX",
     [localize "STR_skw_core_defaultStations", localize "STR_skw_core_defaultStations_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_stations"],
+    [localize "STR_skw_core_tabStations", localize "STR_skw_core_groupBuiltIn"],
     true,
     1
 ] call CBA_fnc_addSetting;
@@ -92,7 +92,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_disabledStations", "EDITBOX",
     [localize "STR_skw_core_disabledStations", localize "STR_skw_core_disabledStations_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_stations"],
+    [localize "STR_skw_core_tabStations", localize "STR_skw_core_groupBuiltIn"],
     "",
     1
 ] call CBA_fnc_addSetting;
@@ -100,7 +100,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_serverStations", "EDITBOX",
     [localize "STR_skw_core_serverStations", localize "STR_skw_core_stationList_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_stations"],
+    [localize "STR_skw_core_tabStations", localize "STR_skw_core_groupLists"],
     "",
     1
 ] call CBA_fnc_addSetting;
@@ -108,7 +108,7 @@ skw_core_stationIndex = createHashMap;
 [
     "skw_core_personalStations", "EDITBOX",
     [localize "STR_skw_core_personalStations", localize "STR_skw_core_stationList_tooltip"],
-    ["SkyWave", localize "STR_skw_core_category_stations"],
+    [localize "STR_skw_core_tabStations", localize "STR_skw_core_groupLists"],
     "",
     0
 ] call CBA_fnc_addSetting;

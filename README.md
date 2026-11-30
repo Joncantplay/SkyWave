@@ -4,14 +4,14 @@
 
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3805849328"><img src="https://img.shields.io/badge/Steam-Workshop-1B2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam Workshop"></a>
-  <a href="https://github.com/Joncantplay/SkyWave/releases"><img src="https://img.shields.io/badge/version-1.1.1-F9A41E?style=for-the-badge" alt="Version 1.1.1"></a>
+  <a href="https://github.com/Joncantplay/SkyWave/releases"><img src="https://img.shields.io/badge/version-1.2.0-F9A41E?style=for-the-badge" alt="Version 1.2.0"></a>
   <img src="https://img.shields.io/badge/Arma%203-2.20%2B-E8336B?style=for-the-badge" alt="Arma 3 2.20 or newer">
   <a href="https://steamcommunity.com/workshop/filedetails/?id=450814997"><img src="https://img.shields.io/badge/requires-CBA__A3-4B1270?style=for-the-badge" alt="Requires CBA_A3"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0-2F6FB2?style=for-the-badge" alt="License GPL-3.0"></a>
 </p>
 
 <p align="center">
-  <b>Internet radio for Arma 3.</b> Live streams in vehicles and on placed radios, in 3D and in sync for every player.
+  <b>Internet radio for Arma 3.</b> Live streams in vehicles, on placed radios and on the portable iWave, in 3D and in sync for every player.
 </p>
 
 <p align="center">
@@ -46,11 +46,21 @@
   allowed.
 
 **Radio window**
-- Station list with search, genre filter, sorting by name or genre, a *copyright-free only* filter and
-  favourites at the top.
+- Station list with search, genre filter (including *Copyright-free*), sorting by name or genre
+  and favourites at the top; the station playing is shown in the design's colour.
 - Now playing: station logo or album cover, track title (click to copy), connection status.
-- On/off, random station, volume, mute for me, custom stream URL, the last ten tracks.
+- Control bar with previous/next station, on/off, random station and mute for me; volume,
+  custom stream URL, the last ten tracks.
 - Movable and resizable; the size of text and controls is a setting.
+- Designs: Default, Legacy (the look up to 1.1) and Christmas; other mods can add their own.
+
+**SkyWave iWave**
+- A portable music player in the inventory: play internet radio through its speaker (others close
+  by hear it in 3D) or headphones (only you).
+- Headphones on one ear only if you like; with TFAR or ACRE it plays quieter while you transmit
+  or hear someone on the radio.
+- Its own small window; put it on the ground and it plays on like a placed radio, which anyone
+  can operate and pick up.
 
 **Stations**
 - 71 built-in stations, a server-wide list and a personal list per player, editable in game in
@@ -60,7 +70,7 @@
 
 **Streamer Mode**
 - Players silence everything that is not marked copyright-free, only for themselves (setting,
-  key or button in the radio window).
+  key or button in the radio window); those stations are greyed out in the list.
 - Servers can allow copyright-free stations only.
 
 **Zeus, Eden and ACE**
@@ -76,7 +86,8 @@
 **Server options**
 - Switch off single built-in stations, custom stream URLs on/off, pictures for custom streams on/off, copyright-free only, radio only
   with the engine running, operation from outside the vehicle, driver and commander only, audible
-  range, switching radios off when the server is empty.
+  range, switching radios off when the server is empty, SkyWave iWave on/off and its speaker
+  range.
 
 English and German.
 
@@ -84,7 +95,7 @@ English and German.
 
 - Arma 3 2.20 or newer
 - [CBA_A3](https://steamcommunity.com/workshop/filedetails/?id=450814997)
-- ACE3 is optional.
+- ACE3, TFAR and ACRE are optional.
 
 The audio runs in an extension (`skywave_x64.dll`) on each player's PC. On servers with
 BattlEye the extension only loads once BattlEye has whitelisted it; until then radios stay silent
@@ -97,6 +108,7 @@ for players with BattlEye enabled. See [docs/server.md](docs/server.md).
 - [docs/stations.md](docs/stations.md): adding stations (in game, CBA settings, mod config,
   scripts) and controlling radios by script
 - [docs/server.md](docs/server.md): running SkyWave on a server
+- [docs/designs.md](docs/designs.md): window designs and how to make your own
 - [CHANGELOG.md](CHANGELOG.md)
 
 ## Building

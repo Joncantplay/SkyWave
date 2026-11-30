@@ -37,7 +37,13 @@ _top = (_top max safezoneY) min (safezoneY + safezoneH - _height);
         (_ch + _sh * _extraH) * _cellH * _scale
     ];
     if (_font > 0) then {
-        _control ctrlSetFontHeight (_font * _cellH * _scale);
+        // Structured text (icon button labels) is sized by its text, in grid cells.
+        if (ctrlType _control == 13) then {
+            _control setVariable ["skw_ui_size", _font * _scale];
+            _control call skw_ui_fnc_renderLabel;
+        } else {
+            _control ctrlSetFontHeight (_font * _cellH * _scale);
+        };
     };
     _control ctrlCommit 0;
 } forEach _table;

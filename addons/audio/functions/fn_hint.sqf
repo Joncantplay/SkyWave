@@ -6,7 +6,7 @@
  */
 params [["_message", "", [""]]];
 
-hintSilent format ["SkyWave\n%1", _message];
+hintSilent _message;
 skw_audio_hintToken = skw_audio_hintToken + 1;
 [{
     if (skw_audio_hintToken == _this) then {

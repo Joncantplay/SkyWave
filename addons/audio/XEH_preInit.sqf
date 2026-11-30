@@ -7,6 +7,9 @@ skw_audio_history = createHashMap;     // source id -> last track titles, newest
 skw_audio_closedCache = createHashMap; // vehicle class -> closed cabin?
 skw_audio_logos = createHashMap;       // station key -> [state, data URL]
 skw_audio_hintToken = 0;
+// Radio traffic for this player, reported by the TFAR and ACRE compatibility addons:
+// name -> true while there is traffic. The iWave can play quieter meanwhile.
+skw_audio_trafficSources = createHashMap;
 
 private _categoryAudio = ["SkyWave", localize "STR_skw_audio_category_audio"];
 
@@ -29,7 +32,7 @@ private _categoryAudio = ["SkyWave", localize "STR_skw_audio_category_audio"];
 [
     "skw_audio_range", "SLIDER",
     [localize "STR_skw_audio_range", localize "STR_skw_audio_range_tooltip"],
-    _categoryAudio,
+    [localize "STR_skw_core_tabServer", localize "STR_skw_core_groupStreams"],
     [30, 300, 120, 0],
     1
 ] call CBA_fnc_addSetting;

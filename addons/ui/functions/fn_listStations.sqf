@@ -21,7 +21,7 @@ private _rows = [];
         ((_x get "source") != "personal" || _urlAllowed)
         && {_search == "" || {_name find _search >= 0} || {_genre find _search >= 0}}
         && {(_x get "copyrightFree") || {!skw_ui_freeOnly}}
-        && {skw_ui_genreFilter == "" || {(_x get "genre") == skw_ui_genreFilter}}
+        && {skw_ui_genreFilter == "" || {(_x get "genre") == skw_ui_genreFilter} || {skw_ui_genreFilter == "#free" && {_x get "copyrightFree"}}}
     ) then {
         // Sort key first: genre sorts by genre, then name.
         _rows pushBack [[_name, _genre + "|" + _name] select _byGenre, _x];
